@@ -5,3 +5,5 @@ Day 2 - Job Openings
 Implementation: Created the Job Openings custom object, Configured Client, Status and Minimum Experience fields, Created three job opening records, Customized list views and visible columns.
 Day 3 - Candidates and Applications
 Implementation :Created two custom objects: Candidates and Applications. Configured the required custom fields. Established Lookup and Master-Detail relationships. Configured the custom object tab for Candidates.
+Day 4 - Rules That Protect the Data
+Implementation :Created a validation rule to prevent negative years of experience. Implemented a validation rule to prevent new applications for closed job openings. Configured an eligibility indicator to identify candidates who meet the minimum experience requirements. Customised list views to display eligibility results.
